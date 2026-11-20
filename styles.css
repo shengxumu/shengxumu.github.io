@@ -51,7 +51,6 @@ section[id], #main-content { scroll-margin-top: 24px; }
 .entry-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 15px; margin-bottom: 3px; }
 .date { font-size: 12px; color: var(--muted); white-space: nowrap; }
 .education-detail p { font-size: 13px; margin: 1px 0; }
-.coursework { margin: -7px 0 0; font-size: 13px; color: #555; }
 .secondary { color: #555; }
 .publication { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 24px; align-items: center; margin: 0 0 27px; }
 .paper-image { display: block; }
@@ -68,13 +67,11 @@ section[id], #main-content { scroll-margin-top: 24px; }
 .submission-meta { margin: 0 0 7px; color: #666; font-size: 12px; }
 .research-topics { margin: 0; padding-left: 19px; color: #555; font-size: 13px; }
 .research-topics li + li { margin-top: 4px; }
+.anonymity-note { margin: 9px 0 0; font-size: 12px; font-style: italic; color: #666; }
 .entry { margin: 0 0 17px; }
 .entry p { margin: 2px 0; font-size: 13px; }
 .entry-meta { color: var(--muted); }
-.entry-text, .project-list p { color: #555; }
-.project-list { margin: 0; padding: 0; list-style: none; }
-.project-list li + li { margin-top: 17px; }
-.project-list p { margin: 2px 0; font-size: 13px; }
+.entry-text { color: #555; }
 .honors-list { margin: 0; padding-left: 19px; font-size: 13px; }
 .honors-list li { margin-bottom: 9px; padding-left: 1px; }
 #about p { font-size: 13px; }
@@ -94,7 +91,7 @@ section[id], #main-content { scroll-margin-top: 24px; }
   .education-entry { gap: 14px; align-items: flex-start; }
   .school-logo { width: 45px; height: 45px; margin-top: 4px; }
   .education-detail p { font-size: 12px; }
-  .coursework, .research-topics, .honors-list { font-size: 12px; }
+  .research-topics, .honors-list { font-size: 12px; }
   .publication { grid-template-columns: 135px minmax(0, 1fr); gap: 16px; align-items: start; }
   .paper-title { font-size: 13px; }
   .paper-summary { font-size: 12px; }
@@ -122,5 +119,5 @@ section[id], #main-content { scroll-margin-top: 24px; }
   .profile-photo { width: 120px; }
   .publication { grid-template-columns: 150px minmax(0, 1fr); }
   .paper-image { width: auto; }
-  .publication, .entry, .education-entry, .project-list li { break-inside: avoid; }
+  .publication, .entry, .education-entry { break-inside: avoid; }
 }

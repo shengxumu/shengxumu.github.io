@@ -12,4 +12,4 @@ Layout adapted from [Dewen Liu's homepage](https://ldwww-divesss.github.io/), wh
 
 The Tsinghua seal in `assets/tsinghua.svg` contains the original vector artwork extracted from page 5 (A-1-01) of the university's official [Visual Identity System Guidelines](https://vi.tsinghua.edu.cn/download/VisualIdentity-cn.pdf), linked from the [official seal page](https://vi.tsinghua.edu.cn/gk/xxbz/xh.htm). Its shapes and colors are preserved. AKV artwork is from the [project page](https://fuvty.github.io/thinking_yard_project_page/projects/akv/).
 
-Education, manuscripts under review, research experience, project results, awards, and activities follow the current downloadable `cv.pdf`. That PDF lists one public preprint and two manuscripts under review at ACM CHI 2027. The page closes with a short About Me section.
+Education, publications, awards, and experience follow the current downloadable `cv.pdf`. That PDF lists one public preprint and two manuscripts under review at ACM CHI 2027. The page closes with a short About Me section.
